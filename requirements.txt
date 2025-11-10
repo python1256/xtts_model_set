@@ -1,0 +1,30 @@
+torch
+torchvision
+torchaudio
+google-generativeai
+sounddevice 
+webrtcvad 
+simpleaudio 
+faster-whisper 
+huggingface-hub
+requests
+python-dotenv
+kokoro-tts
+transformers
+accelerate
+peft
+
+
+
+# # constraints.txt  (Python 3.10)
+# numpy==1.22.0
+# TTS==0.22.0
+# torch==2.1.2
+# torchaudio==2.1.2
+# transformers==4.39.3
+# tokenizers==0.15.2
+# simpleaudio==1.0.4
+# sounddevice==0.4.6
+# webrtcvad==2.0.10
+# numba==0.58.1
+# pyttsx3==2.90

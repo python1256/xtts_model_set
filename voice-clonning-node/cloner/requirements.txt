@@ -1,0 +1,65 @@
+# fastapi==0.116.0
+# # torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+# # torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+# uvicorn==0.35.0
+# python-dotenv==1.1.1
+# pydantic==2.11.7
+# aiofiles==24.1.0
+# numpy==1.23.5
+# librosa==0.10.0.post2
+# sounddevice==0.5.2
+# PyAudio==0.2.14
+# pydub==0.25.1
+# pvcheetah==2.2.1
+# # elevenlabs==2.7.1
+# TTS==0.14.3
+# transformers==4.53.1
+# # pymongo[srv]==4.13.2
+# requests==2.32.4
+# # kafka-python==2.2.15
+# # python-socketio[client]==5.13.0
+# pillow==11.3.0
+# omegaconf==2.3.0
+# python-multipart==0.0.20
+# soundfile==0.13.1
+# pandas==1.5.3
+# networkx==3.2.1
+# pyogg==0.6.14a1
+
+
+
+# fastapi==0.116.0
+# uvicorn==0.35.0
+# python-dotenv==1.1.1
+# pydantic==2.11.7
+# aiofiles==24.1.0
+# numpy==1.23.5
+# pydub==0.25.1
+# soundfile==0.13.1
+# TTS==0.14.3
+# pyogg
+# python-multipart==0.0.20
+
+
+
+# TTS & audio
+fastapi==0.116.0
+uvicorn[standard]
+python-dotenv==1.1.1
+pydantic==2.11.7
+aiofiles==24.1.0
+python-multipart==0.0.20
+
+# force numpy compatible with TTS==0.22.0 on Python 3.10
+numpy==1.22.0
+
+TTS==0.22.0
+
+# Audio libraries
+pydub==0.25.1
+soundfile==0.13.1
+pyogg
+opuslib==3.0.1
+
+mongoengine==0.27.0
+pymongo==4.3.3
